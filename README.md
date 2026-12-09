@@ -25,4 +25,4 @@ Engineering student at UDLAP · Puebla, Mexico
 End-to-end proof of concept, architected and built with AI-assisted engineering. Biometric authentication (Face ID through WebAuthn / passkeys) connected to dedicated FPGA hardware that controls the dispenser. Delivered like a client engagement: requirements, architecture, implementation, security review and full documentation.
 
 **[BioMedGest](https://github.com/CrazzyCoderHacker/biomedsys)**
-Medical equipment management platform for hospitals: React, TypeScript and Supabase, installable as a PWA.
+Clinical engineering platform for hospitals (co-developed in a two-person team): equipment inventory with QR, automatic corrective work orders, preventive maintenance and technovigilance. React, TypeScript and Supabase (PostgreSQL with row-level security).
